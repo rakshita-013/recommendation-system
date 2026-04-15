@@ -71,7 +71,4 @@ Output:
 - Deep Learning with AI  
 - Data Science Course  
 
----
 
-## 📜 License
-This project is for educational purposes.
