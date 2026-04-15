@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recommendation System</title>
+</head>
+<body>
+    <h1>🤖 Recommendation System</h1>
+
+    <form method="POST" action="/recommend">
+        <input type="text" name="user_input" placeholder="Enter your interest" required>
+        <button type="submit">Get Recommendations</button>
+    </form>
+
+    {% if results %}
+        <h2>Top Recommendations:</h2>
+        <ul>
+        {% for item in results %}
+            <li>{{ item }}</li>
+        {% endfor %}
+        </ul>
+    {% endif %}
+</body>
+</html>
